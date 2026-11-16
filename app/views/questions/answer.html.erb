@@ -1,0 +1,6 @@
+<div class="container d-flex flex-column min-vh-100 justify-content-center col-md-4">
+  <h1 class="mb-4">Stupid coaching</h1>
+  <div class="alert alert-primary"><strong>me:</strong> <%= @question %></div>
+  <div class="alert alert-success"><strong>coach:</strong> <%= @message %></div>
+  <%= link_to "Ask a new question", ask_path, class: "btn btn-primary" %>
+</div>
